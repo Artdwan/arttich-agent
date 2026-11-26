@@ -3,3 +3,5 @@
 node_modules/
 *.log
 .openclaw-install-stage*
+memory/
+DREAMS.md

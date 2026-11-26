@@ -1,0 +1,5 @@
+﻿media/
+*.exe
+node_modules/
+*.log
+.openclaw-install-stage*
